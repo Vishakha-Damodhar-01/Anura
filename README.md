@@ -40,7 +40,7 @@ ANURA is an intelligent career guidance platform designed to bridge the gap betw
 * API Keys for your LLM provider (Gemini/OpenAI) and Vector DB.
 
 ### 1. Clone the Repository
-## git clone [https://github.com/your-username/anura.git](https://github.com/your-username/anura.git)
+ git clone [https://github.com/your-username/anura.git](https://github.com/Vishakha_Damodhar-01/anura.git)
 ```bash
 git clone https://github.com/Vishakha_Damodhar-01/anura.git
 cd anura
